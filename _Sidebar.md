@@ -2,7 +2,7 @@
 * [Home](#home)
 
 **Getting Started**
-* [First Start](first_start)
+* [First Start](#first_start)
 
 **Hardware Preparation**
 * [Hardware Preparation](#hardware-preparation)
