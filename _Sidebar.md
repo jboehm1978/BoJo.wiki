@@ -1,3 +1,5 @@
 **byteWIKI**
-*[Home](#home)
-*[Getting Started](#getting_started)
+* [Home](#home)
+
+**Getting Started**
+* [First Start](#first_start)
