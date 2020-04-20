@@ -4,9 +4,12 @@
 **Getting Started**
 * [First Start](#first_start)
 
-**[Hardware Preparation](#hardware-preparation)**
-**[Software Development](#software-development)**
-  * [1.Where do you get the toolchain?](#1.where-do-you-get-the-toolchain?)
+**Hardware**
+* [Hardware Preparation](#hardware-preparation)
+
+**Software**
+* [Software Development](#software-development)
+  * [1. Where do you get the toolchain?](#1.-where-do-you-get-the-toolchain?)
     + [1.1 byteDEVKIT](#1.1-bytedevkit)
     + [1.2 bytePANEL](#1.2-bytepanel)
   * [2. Where do you get the Image for your SD-Card?](#2.-where-do-you-get-the-image-for-your-sd-card?)
