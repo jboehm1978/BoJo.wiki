@@ -5,3 +5,6 @@
 It is splitted into four different sections:
 
 [First Start](https://github.com/jboehm1978/BoJo/wiki/First-Start) / [Hardware Preparation](https://github.com/jboehm1978/BoJo/wiki/Hardware-Preparation) / [Software Development](#software-development) / [Hardware Development](#hardware-development)
+
+![](https://www.bytesatwork.io/wp-content/uploads/2019/04/iMX6plus-e1519234581332-1.png)
+
