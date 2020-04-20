@@ -4,7 +4,7 @@
 **Getting Started**
 * [First Start](#first_start)
 
-**Hardware**
+**Hardware Preparation**
 * [Hardware Preparation](#hardware-preparation)
 
 **Software**
@@ -29,6 +29,8 @@
   * [7. How do you use the toolchain?](#7.-how-do-you-use-the-toolchain?)
   	+ [7.1 byteENGINE AM335x](#7.1-byteengine-am335x)
   	+ [7.2 byteENGINE STM32MP1x](#7.2-byteengine-stm32mp1x)
-**[Hardware Development](#hardware-development)**
+
+**Hardware Development**
+* [Hardware Development](#hardware-development)
   * [byteENGINE AM335x](#byteengine-am335x)
   * [byteENGINE STM32MP1x](#byteengine-stm32mp1x)
