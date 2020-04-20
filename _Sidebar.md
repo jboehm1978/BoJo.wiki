@@ -5,7 +5,7 @@
 * [First Start](https://github.com/jboehm1978/BoJo/wiki/First-Start)
 
 **Hardware Preparation**
-* [Hardware Preparation](#hardware-preparation)
+* [Hardware Preparation](https://github.com/jboehm1978/BoJo/wiki/Hardware-Preparation)
 
 **Software**
 * [Software Development](#software-development)
